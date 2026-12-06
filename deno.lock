@@ -2,39 +2,41 @@
   "version": "5",
   "specifiers": {
     "jsr:@alexreardon/limit-once@0.8": "0.8.0",
-    "jsr:@cliffy/command@1.0.0-rc.8": "1.0.0-rc.8",
-    "jsr:@cliffy/flags@1.0.0-rc.8": "1.0.0-rc.8",
-    "jsr:@cliffy/internal@1.0.0-rc.8": "1.0.0-rc.8",
-    "jsr:@cliffy/table@1.0.0-rc.8": "1.0.0-rc.8",
-    "jsr:@cross/deepmerge@1": "1.0.0",
-    "jsr:@cross/dir@^1.1.0": "1.1.1",
-    "jsr:@cross/env@1": "1.0.3",
+    "jsr:@cliffy/command@^1.3.1": "1.3.1",
+    "jsr:@cliffy/flags@^1.3.1": "1.3.1",
+    "jsr:@cliffy/internal@^1.3.1": "1.3.1",
+    "jsr:@cliffy/table@^1.3.1": "1.3.1",
+    "jsr:@cross/deepmerge@1": "1.0.1",
+    "jsr:@cross/dir@^1.1.0": "1.3.3",
+    "jsr:@cross/env@1": "1.0.5",
     "jsr:@cross/fs@~0.1.11": "0.1.14",
     "jsr:@cross/runtime@1": "1.2.1",
     "jsr:@cross/utils@0.16": "0.16.0",
-    "jsr:@hugoalh/range-iterator@3": "3.0.0",
-    "jsr:@hugoalh/setation@^2.0.1": "2.0.1",
+    "jsr:@hugoalh/range-iterator@^3.0.3": "3.0.3",
+    "jsr:@hugoalh/setation@^2.0.3": "2.0.3",
+    "jsr:@hugoalh/sort@0.5": "0.5.1",
     "jsr:@korkje/memz@0.2.1": "0.2.1",
-    "jsr:@macil/aocd@^2.0.3": "2.0.3",
+    "jsr:@macil/aocd@^2.0.4": "2.0.4",
     "jsr:@macil/grid@~0.2.2": "0.2.2",
     "jsr:@std/assert@^1.0.19": "1.0.19",
-    "jsr:@std/cli@^1.0.6": "1.0.29",
-    "jsr:@std/data-structures@^1.0.11": "1.0.11",
-    "jsr:@std/fmt@~1.0.2": "1.0.10",
-    "jsr:@std/internal@^1.0.12": "1.0.13",
-    "jsr:@std/path@^1.0.6": "1.1.4",
-    "jsr:@std/path@^1.0.8": "1.1.4",
-    "jsr:@std/text@~1.0.7": "1.0.19",
+    "jsr:@std/cli@^1.0.6": "1.0.32",
+    "jsr:@std/data-structures@^1.1.3": "1.1.3",
+    "jsr:@std/fmt@^1.0.10": "1.0.10",
+    "jsr:@std/internal@^1.0.12": "1.0.14",
+    "jsr:@std/internal@^1.0.14": "1.0.14",
+    "jsr:@std/path@^1.0.6": "1.1.6",
+    "jsr:@std/path@^1.0.8": "1.1.6",
+    "jsr:@std/text@^1.0.19": "1.1.0",
     "npm:@easy-data-structure-js/union-find@1": "1.0.0",
-    "npm:mnemonist@~0.40.4": "0.40.4",
+    "npm:mnemonist@~0.40.8": "0.40.8",
     "npm:z3-solver@^5.5.0": "5.5.0"
   },
   "jsr": {
     "@alexreardon/limit-once@0.8.0": {
       "integrity": "5d074aa6470a789b90ff0c108f0a1bb32815a1e16e7fb5e0f14c571e0afb8d0e"
     },
-    "@cliffy/command@1.0.0-rc.8": {
-      "integrity": "758147790797c74a707e5294cc7285df665422a13d2a483437092ffce40b5557",
+    "@cliffy/command@1.3.1": {
+      "integrity": "366ab6d5f68abe3ded22c09f65c151cfba600fa26690a4763f390c2f1e07ca4d",
       "dependencies": [
         "jsr:@cliffy/flags",
         "jsr:@cliffy/internal",
@@ -43,34 +45,35 @@
         "jsr:@std/text"
       ]
     },
-    "@cliffy/flags@1.0.0-rc.8": {
-      "integrity": "0f1043ce6ef037ba1cb5fe6b1bcecb25dc2f29371a1c17f278ab0f45e4b6f46c",
+    "@cliffy/flags@1.3.1": {
+      "integrity": "12f38efa0c8c2531c09f1b9a70bae4c4dcfbe01793bac11ac8ac92dddedaa294",
       "dependencies": [
+        "jsr:@cliffy/internal",
         "jsr:@std/text"
       ]
     },
-    "@cliffy/internal@1.0.0-rc.8": {
-      "integrity": "34cdf2fad9b084b5aed493b138d573f52d4e988767215f7460daf0b918ff43d8"
+    "@cliffy/internal@1.3.1": {
+      "integrity": "b309718fbfb8a226e74bc06f151d4459c2bdfa7ce68482decca75106bbf28816"
     },
-    "@cliffy/table@1.0.0-rc.8": {
-      "integrity": "8bbcdc2ba5e0061b4b13810a24e6f5c6ab19c09f0cce9eb691ccd76c7c6c9db5",
+    "@cliffy/table@1.3.1": {
+      "integrity": "483c43936b9be148cbedd8bd39e5c0d098c9c87c4667fe2ad9b8acff77f79b8b",
       "dependencies": [
         "jsr:@std/fmt"
       ]
     },
-    "@cross/deepmerge@1.0.0": {
-      "integrity": "1e1318a74e31ba1959b9aa0acae8bd417b806f74ffd25ac07c90e12f83ad6b1d"
+    "@cross/deepmerge@1.0.1": {
+      "integrity": "7a224229f1a463087d62cef8729d26263ed4f5e3c2f2bfec64fc0a16a9dbc754"
     },
-    "@cross/dir@1.1.1": {
-      "integrity": "b90bd555fb1c145c38b3925c319a92ace4c7de200512dbc9347b70ce7b8a4324",
+    "@cross/dir@1.3.3": {
+      "integrity": "399275e1636bff91ce289669c007f471b94e1ed566c23c799684452bc4e8b872",
       "dependencies": [
         "jsr:@cross/env",
         "jsr:@cross/runtime",
         "jsr:@cross/utils"
       ]
     },
-    "@cross/env@1.0.3": {
-      "integrity": "218d2dd68bec55cf047d1670a8bddc304b9c011a8ad22e647afa916bb796c8b4",
+    "@cross/env@1.0.5": {
+      "integrity": "7690e408079ac0a50b0d5f603d3b0684b4e8bb4cf1c924d9183030218c7c396e",
       "dependencies": [
         "jsr:@cross/deepmerge",
         "jsr:@cross/runtime"
@@ -94,17 +97,23 @@
         "jsr:@cross/runtime"
       ]
     },
-    "@hugoalh/range-iterator@3.0.0": {
-      "integrity": "6e72977a1f3f337ba711f4189504acb294d889edd347c185190490a1d6ee5973"
+    "@hugoalh/range-iterator@3.0.3": {
+      "integrity": "21e983abbc7c0f66ae2c245275bdc59a8963ea9f16936becb2ca3c731ccd7c75"
     },
-    "@hugoalh/setation@2.0.1": {
-      "integrity": "3bf0d87cd39a51103da1f7de66c6ea1f6b13d3f2df9bce4a7f31cb10b4df5ab7"
+    "@hugoalh/setation@2.0.3": {
+      "integrity": "1f52ac4354339121745959c16a249168d7730ef7f9e9945aa90392ab8ab714d4",
+      "dependencies": [
+        "jsr:@hugoalh/sort"
+      ]
+    },
+    "@hugoalh/sort@0.5.1": {
+      "integrity": "1f2fe5aac2a6999894155e67b4a00ccbaf27a2181fb71715860b8d1d5dfb5a0b"
     },
     "@korkje/memz@0.2.1": {
       "integrity": "ea68db152c9454143a8440edfd88ec7710b73a9c334a81f4299ef0cd6de5c25f"
     },
-    "@macil/aocd@2.0.3": {
-      "integrity": "ccb39c0e444db58f144cb4aa55f344b57b0f747dda32841a20c6277060f5a4cc",
+    "@macil/aocd@2.0.4": {
+      "integrity": "1da3309515993a3b6975726ab603921b62633c216fb679634d4370d3b8dd77d8",
       "dependencies": [
         "jsr:@cliffy/command",
         "jsr:@cross/dir",
@@ -122,14 +131,14 @@
     "@std/assert@1.0.19": {
       "integrity": "eaada96ee120cb980bc47e040f82814d786fe8162ecc53c91d8df60b8755991e",
       "dependencies": [
-        "jsr:@std/internal"
+        "jsr:@std/internal@^1.0.12"
       ]
     },
-    "@std/cli@1.0.29": {
-      "integrity": "fa4ef29130baa834d8a13b7d138240c3a2fcfba740bfb7afa646a360a15ec84f"
+    "@std/cli@1.0.32": {
+      "integrity": "188b3a100d6202d64e3f5bd3d799c7fa4f6d77f92cc65eb7f641c1fa0aa92a66"
     },
-    "@std/data-structures@1.0.11": {
-      "integrity": "53b98ed7efa61f107dfc14244bd2ec5557f7f7ee0bbaef6d449d7937facacb89",
+    "@std/data-structures@1.1.3": {
+      "integrity": "a5ec67199e79ee5b29123474d93fa9a47701ec08a4ef3bd1b623a36476306c5b",
       "dependencies": [
         "jsr:@std/assert"
       ]
@@ -137,17 +146,17 @@
     "@std/fmt@1.0.10": {
       "integrity": "90dfba288802ac6de82fb31d0917eb9e4450b9925b954d5e51fc29ac07419db5"
     },
-    "@std/internal@1.0.13": {
-      "integrity": "2f9546691d4ac2d32859c82dff284aaeac980ddeca38430d07941e7e288725c0"
+    "@std/internal@1.0.14": {
+      "integrity": "291516b3d4c35024d6ffbc0a9df5bf4c64116e05b50012cf846710152d2ffdf7"
     },
-    "@std/path@1.1.4": {
-      "integrity": "1d2d43f39efb1b42f0b1882a25486647cb851481862dc7313390b2bb044314b5",
+    "@std/path@1.1.6": {
+      "integrity": "c68485c2a4dfbb5ae3cc74fae4e8c4e5d874cf8a8ed12927917235c758b46cbe",
       "dependencies": [
-        "jsr:@std/internal"
+        "jsr:@std/internal@^1.0.14"
       ]
     },
-    "@std/text@1.0.19": {
-      "integrity": "003a0e032d360e8c3a4e0410fb792c77a66bd6553fee9d60c6ec1bce30d29223"
+    "@std/text@1.1.0": {
+      "integrity": "3db511996317f63e35b76fe18fe35249723ae0ff6f8305398c78dd64ffa809a7"
     }
   },
   "npm": {
@@ -160,8 +169,8 @@
         "tslib"
       ]
     },
-    "mnemonist@0.40.4": {
-      "integrity": "sha512-ZAv+KNavneRVzu4tUeOgzkScI3W5BGwZ3rkxIpKtzzVgfTtWQFN1CgX0U72cyvyh3iTuHL3SiSmrQxTlryEIcw==",
+    "mnemonist@0.40.8": {
+      "integrity": "sha512-tebbu8e/W45Nz7USfGcmnHUiOcNsXa9Mow8eb0UPwOk3gu6grw0/2+SefXBJCgDQpE9mdn7dNUMJBra9mcRUVw==",
       "dependencies": [
         "obliterator"
       ]
@@ -181,14 +190,14 @@
   },
   "workspace": {
     "dependencies": [
-      "jsr:@hugoalh/range-iterator@3",
-      "jsr:@hugoalh/setation@^2.0.1",
-      "jsr:@macil/aocd@^2.0.3",
+      "jsr:@hugoalh/range-iterator@^3.0.3",
+      "jsr:@hugoalh/setation@^2.0.3",
+      "jsr:@macil/aocd@^2.0.4",
       "jsr:@macil/grid@~0.2.2",
       "jsr:@std/assert@^1.0.19",
-      "jsr:@std/data-structures@^1.0.11",
+      "jsr:@std/data-structures@^1.1.3",
       "npm:@easy-data-structure-js/union-find@1",
-      "npm:mnemonist@~0.40.4",
+      "npm:mnemonist@~0.40.8",
       "npm:z3-solver@^5.5.0"
     ]
   }
