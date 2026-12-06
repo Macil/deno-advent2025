@@ -1,4 +1,4 @@
-import type { Bool, Context, Expr, Model, Solver } from "@macil/z3-solver";
+import type { Bool, Context, Expr, Model, Solver } from "z3-solver";
 
 function generateConstraint<Name extends string>(
   Z3: Context<Name>,

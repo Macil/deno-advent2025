@@ -1,5 +1,5 @@
 import { assert, assertEquals } from "@std/assert";
-import { init } from "@macil/z3-solver";
+import { init } from "z3-solver";
 import { getSolutions } from "./z3_helpers.ts";
 import { map } from "./async_iterator_helpers.ts";
 const { Context } = await init();
